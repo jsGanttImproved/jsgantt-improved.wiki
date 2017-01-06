@@ -1,6 +1,6 @@
 A fully featured gantt chart component built entirely in Javascript, CSS and AJAX. No images required.
 
-You can view a live example at http://jsganttimproved.x10host.com/
+You can view a live example at https://jsganttimproved.github.io/jsgantt-improved/
 
 Features include:
   * Tasks & Collapsible Task Groups
@@ -17,5 +17,3 @@ Features include:
   * Support for Internationalisation (all hard coded strings can be overridden)
 
 Project forked as I was unable to contact the original maintainers.  This work was done to support a personal project that didn't warrant a more heavyweight system (e.g. the dojo toolkit gantt chart features).
-
-Latest Release: v1.7.5 - Migration to GitHub
