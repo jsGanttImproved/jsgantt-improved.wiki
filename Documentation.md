@@ -5,8 +5,8 @@ Creating a basic Gantt Chart
 
 ## Include JSGantt CSS and Javascript ##
 ```html
-<link rel="stylesheet" type="text/css" href="jsgantt.css" />
-<script language="javascript" src="jsgantt.js"></script>
+<link href="jsgantt.css" rel="stylesheet" type="text/css"/>
+<script src="jsgantt.js" type="text/javascript"></script>
 ```
 
 ## Create a div element to hold the gantt chart ##
@@ -316,14 +316,14 @@ g.setFormatArr('Day', 'Week', 'Month', 'Quarter'); // Even with setUseSingleCell
 Putting all this information together the final code to produce the chart included in the example index file provided is as follows:
 
 ```html
-<link rel="stylesheet" type="text/css" href="jsgantt.css" />
-<script language="javascript" src="jsgantt.js"></script>
+<link href="jsgantt.css" rel="stylesheet" type="text/css"/>
+<script src="jsgantt.js" type="text/javascript"></script>
 
 <div style="position:relative" class="gantt" id="GanttChartDIV"></div>
 
 <script>
 
-var g = new JSGantt.GanttChart('g',document.getElementById('GanttChartDIV'), 'day');
+var g = new JSGantt.GanttChart(document.getElementById('GanttChartDIV'), 'day');
 
 if( g.getDivId() != null ) {
 g.setCaptionType('Complete');
